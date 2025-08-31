@@ -1,0 +1,7 @@
+.paragraph {
+	/* font-family: var(--font-family); */
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 150%;
+	color: #8e95a9;
+}
