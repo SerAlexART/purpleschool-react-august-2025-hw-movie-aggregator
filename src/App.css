@@ -5,6 +5,11 @@
   text-align: center;
 }
 
+body {
+  background-color: #121829;
+  color: #ffffff;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
